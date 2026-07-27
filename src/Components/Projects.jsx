@@ -50,7 +50,6 @@ function Card({ p, big }) {
 }
 
 const projects = [
-  { title: 'Generative AI App', desc: 'AI-integrated hackathon app — tagline generation, startup names, web code generation & live preview.', tech: ['React+Vite','Express','MongoDB','AI'], link: 'https://minihackathon-delta.vercel.app/', featured: true, color: 'from-[#c8ff00]/15 via-emerald-500/10 to-cyan-500/10' },
   { title: 'Todo App', desc: 'Responsive, high-performance Todo with secure backend, real-time updates & clean architecture.', tech: ['React','Vite','Express','MongoDB'], link: 'https://react-todo-frontend-liart.vercel.app/', featured: true, color: 'from-purple-500/15 via-indigo-500/10 to-blue-500/10' },
   { title: 'Air-for-Share', desc: 'Real-time P2P text & media sharing with Cloudinary integration for optimized delivery.', tech: ['React','Cloudinary','Firebase','Tailwind'], link: 'https://react-air-for-share.vercel.app', featured: false, color: 'from-pink-500/15 to-rose-500/10' },
   { title: 'Expense Manager', desc: 'Financial tracker with categorized transactions, automated balance calculations & dashboard.', tech: ['React','Context API','LocalStorage'], link: 'https://react-expance-management.vercel.app', featured: false, color: 'from-amber-500/15 to-orange-500/10' },
