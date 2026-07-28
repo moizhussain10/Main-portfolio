@@ -1,5 +1,4 @@
 import { useState, useEffect, useCallback } from 'react'
-import CustomCursor from './Components/CustomCursor'
 import Grain from './Components/Grain'
 import Navbar from './Components/Navbar'
 import Hero from './Components/Hero'
@@ -37,7 +36,7 @@ function App() {
 
   return (
     <div className="min-h-screen overflow-hidden" style={{ background: 'var(--bg)' }}>
-      {!isTouch() && <CustomCursor />}
+      
       <Grain />
       <Navbar scrollY={scrollY} />
       <Hero scrollY={scrollY} />
